@@ -11,7 +11,6 @@ export default function App() {
   const [loading, setLoading] = useState(true)
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedTypes, setSelectedTypes] = useState([])
-  const [selectedType, setSelectedType] = useState(null)  // 임시로 유지 (Task 4에서 제거)
   const [filterMode, setFilterMode] = useState('or')
   const [sortBy, setSortBy] = useState('id-asc')
 
